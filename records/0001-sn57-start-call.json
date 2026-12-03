@@ -1,0 +1,107 @@
+{
+  "format": "roa-owner-call/1",
+  "record": "0001",
+  "kind": "owner-call (published after execution under a one-time owner exception; see notice)",
+  "status": "executed",
+  "network": "finney",
+  "genesis_hash": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+  "runtime_spec_version": 497,
+  "sdk": "none used to compose: call bytes are read from the executed extrinsic and the hash recomputed from those bytes",
+  "netuid": 57,
+  "pallet": "SubtensorModule",
+  "call": "start_call",
+  "args": [
+    {
+      "name": "netuid",
+      "type": "NetUid (u16)",
+      "value": 57
+    }
+  ],
+  "call_parts": {
+    "pallet_index": "0x07",
+    "call_index": "0x5c",
+    "args_hex": "0x3900"
+  },
+  "call_data_hex": "0x075c3900",
+  "call_hash": "0xa37cb16813a5b06fa6817a3312ee6749647d0d2284e337dc27d894dec92217fc",
+  "origin": "5Gjff3UBSJQLeCNTdme1Cb5E7SiePiw6QHFsZhJz8JScpkoi",
+  "source_refs": [
+    "https://github.com/RaoFoundation/subtensor/releases/tag/v497 (commit 24e1fc7b12ea7ce9d390925dac602ba961997824; spec_version 497 at runtime/src/lib.rs#L283; 301 redirect from https://github.com/opentensor/subtensor/releases/tag/v497; checked 2026-12-03)",
+    "https://github.com/RaoFoundation/subtensor/blob/24e1fc7b12ea7ce9d390925dac602ba961997824/pallets/subtensor/src/macros/dispatches.rs#L1734-L1739 (call_index 92, start_call -> do_start_call; checked 2026-12-03)",
+    "https://github.com/RaoFoundation/subtensor/blob/24e1fc7b12ea7ce9d390925dac602ba961997824/pallets/subtensor/src/subnets/subnet.rs#L630-L656 (do_start_call checks and state writes; checked 2026-12-03)"
+  ],
+  "companion": {
+    "label": "burn weight row (set before the start by the owner hotkey)",
+    "call": "SubtensorModule.set_weights(netuid=57, dests=[0], weights=[65535], version_key=0)",
+    "call_data_hex": "0x0700390004000004ffff0000000000000000",
+    "call_hash": "0x63442ee12c03a5d70766b8ee0390bf557aa91cafcb5116becf320f6aa10ff78f",
+    "signer": "5Dy68uqWebBbN6cKPUFAJk3CNzWcMXYUYcw4i5dLCavoZGbv",
+    "signer_pubkey": "0x542ffeee2ca0cd51a9d1710de084c2457ac708849fdf4367f081f6b05eac9e34",
+    "fee_payer": {
+      "who": "5Gjff3UBSJQLeCNTdme1Cb5E7SiePiw6QHFsZhJz8JScpkoi",
+      "actual_fee": 0,
+      "pays_fee": "No"
+    },
+    "effect": "UID 8 puts its full weight on UID 0 (event SubtensorModule.WeightsSet for subnet 57, UID 8)",
+    "executed": {
+      "block_number": 9637077,
+      "block_hash": "0x6d5b7be2767a13b287d9beb7f3d82bcf19360dde56e9dba4fd154f9edb0ca6ab",
+      "extrinsic_index": 21,
+      "extrinsic_hash": "0xefc597b8105ee647a6812e6a4a614ccfd7be9eb39cdaf4fcae01bf78262bcc2a",
+      "result": "ExtrinsicSuccess",
+      "finalized": true
+    }
+  },
+  "checks": [
+    {
+      "id": "P4",
+      "check": "Burn row stored before the start",
+      "result": "Weights(57, UID 8) = [(0, 65535)] at block 9637080 (hash 0xc514b21c8cf387746d82438c919e30ebfdc7f83a9848da76bd27e1e90ddb096c, runtime 497), the block before the start call"
+    }
+  ],
+  "announcement": {
+    "record_commit": null,
+    "announced_utc": "none before execution (one-time exception)",
+    "announcement_links": [],
+    "waiting_period": "waived for this call only (one-time owner exception)",
+    "earliest_send_utc": "not applicable",
+    "planned_block": "not announced in advance"
+  },
+  "go": {
+    "go_utc": "2026-12-02 21:57Z",
+    "go_text": "\"yes, for this time only: GO SN57 tonight: waive record-first and T5-before-start; burn row via proxy, then I sign start_call.\" - [owner]",
+    "go_matches_call_hash": false
+  },
+  "executed": {
+    "block_number": 9637081,
+    "block_hash": "0xd114b1d89eaf1dfa5f575cc43959024ba75ba2db88ffdf3d90a7cf19df4304df",
+    "extrinsic_index": 25,
+    "extrinsic_hash": "0x8c9d88df2879d4d86bda2893288740ff190384a8161e4a090fc13cb62cdd0d55",
+    "signer": "5Gjff3UBSJQLeCNTdme1Cb5E7SiePiw6QHFsZhJz8JScpkoi",
+    "result": "ExtrinsicSuccess",
+    "events": [
+      "Balances.Withdraw 172344",
+      "SubtensorModule.FirstEmissionBlockNumberSet (57, 9637082)",
+      "Balances.Deposit 0",
+      "TransactionPayment.TransactionFeePaid 172344 (tip 0)",
+      "System.ExtrinsicSuccess"
+    ],
+    "finalized": true,
+    "readback": "FirstEmissionBlockNumberSet event value 9637082"
+  },
+  "follow_up_reads": [
+    {
+      "block": 9637381,
+      "block_hash": "0xb38766d9090d66738272980ffc0a38db4e50c5772ed01d560eba37d0e3799b6f",
+      "read": "MinerBurned(57) (fixed-point bits)",
+      "value": 0
+    },
+    {
+      "block": 9637382,
+      "block_hash": "0x61cf9a5c0a94f0d9afb18b79e26e77926cf62aa78c9f3bb5ff9e0c0d570a65ae",
+      "read": "MinerBurned(57) (fixed-point bits)",
+      "value": 4294967296
+    }
+  ],
+  "corrections": []
+}
