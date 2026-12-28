@@ -1,0 +1,158 @@
+{
+  "format": "roa-owner-call/1",
+  "record": "0002",
+  "kind": "escrow-contract-deploy (NOT an owner call: an EVM contract deployment on finney chain 964 by the ROA deployer EOA; published after execution; see notice)",
+  "status": "executed",
+  "network": "finney",
+  "genesis_hash": "0x2f0555cc76fc2840a25a6ea3b9637146806f1f44b090c175ffde2a7e5ab36c03",
+  "runtime_spec_version": 497,
+  "sdk": "cast (Foundry 1.10.1) --create of the creation data built from forge inspect RoaEscrow bytecode + cast abi-encode constructor (authored from the ABI; the 945 argv was not archived)",
+  "netuid": 57,
+  "pallet": "EVM (chain 964), contract RoaEscrow",
+  "call": "contract creation (cast send --create) + 500-rao invited-payer canary lifecycle",
+  "args": [
+    {
+      "name": "pauser",
+      "type": "address",
+      "value": "0x781E98A9334274aEEb09eEd4008Ac8A40289074b"
+    },
+    {
+      "name": "treasuryKey",
+      "type": "address",
+      "value": "0x3923a38B25bC2B5381919D6bd5F9cFC3a980EBCf"
+    },
+    {
+      "name": "disputeKey",
+      "type": "address",
+      "value": "0x8F3C7C70FeaA3DD60e4A16AC3fA42D89fE6658e4"
+    },
+    {
+      "name": "treasury",
+      "type": "address",
+      "value": "0x0110A79E314988a1DdED6EF06AaB68d30A2E37ce"
+    },
+    {
+      "name": "feeBp",
+      "type": "uint256",
+      "value": 1000
+    },
+    {
+      "name": "depositThreshold",
+      "type": "uint256",
+      "value": 24999000000000
+    },
+    {
+      "name": "minDisputeFee",
+      "type": "uint256",
+      "value": 500000000000
+    },
+    {
+      "name": "maxHeld",
+      "type": "uint256",
+      "value": 99000000000000000000
+    }
+  ],
+  "call_parts": {
+    "pallet_index": null,
+    "call_index": null,
+    "args_hex": null
+  },
+  "call_data_hex": null,
+  "call_hash": null,
+  "origin": "0xa87c7ecdf6Ae943eC43a33c28F0860083A781025 (deployer EOA, account label deployer-964)",
+  "source_refs": [
+    "commit e1f1b07c8d8bb1a3d1b7ae355fc36271c165d41a, tag escrow-v3.1-floor-adapt-20261228 (annotated tag object 70be30a4556aadc22d199d418a41294ad5156078)",
+    "contracts/escrow/src/RoaEscrow.sol sha256 da887448b8d5054b8a3e51107ccaf0cbb7956cd28fb46dcb961edd0be9976668",
+    "runtime 11546 bytes (cast code), byte-diff self-check PASS (19 address immutable slots + chain-id 0x03c4 + domainSeparator)"
+  ],
+  "companion": null,
+  "checks": [
+    {
+      "id": "C-M2",
+      "check": "ED-seeding preflight (System.Account free >= 500 rao and EVM balance >= 500000000000 wei per role, code-free, nonces match; dispute key pristine)",
+      "result": "PASS at block 9824517 (manifest sha256 bc54ccf515af396664abf935270e8bd4d8317a9dc84ec084b3c8ad5c56637356)"
+    },
+    {
+      "id": "T1",
+      "check": "sub-floor eth_call negatives on the deployed contract",
+      "result": "0 -> NoValue 0xf2365b5b; 1 -> NotWholeRao 0x89b47855; 1e9/1e11/4.99e11 -> BelowMinCallValue 0xd8bc0485; 499999999999 -> NotWholeRao; 500-rao control returns a job id; held stays 0"
+    },
+    {
+      "id": "R1",
+      "check": "post-deploy getters",
+      "result": "feeBp 1000; depositThreshold 24999000000000; minDisputeFee 500000000000; maxHeld 99000000000000000000; RAO 1e9; MIN_CONTRACT_CALL_VALUE 5e11; paused false; openToAll false; held 0; owed 0; solvent true"
+    },
+    {
+      "id": "R2",
+      "check": "dispute key pristine",
+      "result": "code 0x, balance 0, nonce 0 (after the canary)"
+    },
+    {
+      "id": "R3",
+      "check": "byte-diff self-check (audit waived by the Owner 2026-12-28 22:01Z)",
+      "result": "407 differing bytes all inside 19 address slots + 2-byte chain-id slot 0x03c4 + 32-byte domainSeparator (== live 0x3b52a0ac709344869adf428c9c656e41c951807fa9c6c5066f616fcda7ce0a09); 0 uncovered"
+    }
+  ],
+  "announcement": {
+    "record_commit": null,
+    "announced_utc": null,
+    "announcement_links": [],
+    "waiting_period": "none before execution (published after execution at the Owner's instruction)",
+    "earliest_send_utc": null,
+    "planned_block": null
+  },
+  "go": {
+    "go_utc": "2026-12-28T22:43:00Z",
+    "go_text": "GO 964 ESCROW DEPLOY \u2014 commit e1f1b07c8d8bb1a3d1b7ae355fc36271c165d41a (tag escrow-v3.1-floor-adapt-20261228), source sha256 da887448b8d5054b8a3e51107ccaf0cbb7956cd28fb46dcb961edd0be9976668, runtime 11,546 bytes, chainId 964, RPC https://lite.chain.opentensor.ai, deployer 0xa87c7ecdf6Ae943eC43a33c28F0860083A781025 (account label deployer-964); constructor FLOOR SET: feeBp 1000, depositThreshold 24999000000000, minDisputeFee 500000000000, maxHeld 99000000000000000000; roles fresh EOAs: pauser 0x781E98A9334274aEEb09eEd4008Ac8A40289074b, treasuryKey 0x3923a38B25bC2B5381919D6bd5F9cFC3a980EBCf, disputeKey 0x8F3C7C70FeaA3DD60e4A16AC3fA42D89fE6658e4 (pristine, never funded, never signs), treasury 0x0110A79E314988a1DdED6EF06AaB68d30A2E37ce; invited payer exactly one 0x3514c4C2C384b8e876BeEF057E177879c4DA1871, per-job ceiling 0.1 TAO provisional; canary supplier 0xe0012f22ce16Aa5E9a5620ae8cD86A17971E5CCa, relayer 0x9ADe99EBd8B7826057836c18e969cc475b45b593; C-M2 manifest /root/roa-lead/notes/964-cm2-manifest-20261228-2240Z.json sha256 ba9cb2b7cb74b8b8191fa70e19a0c5db62febabf8947061258a552c7f72de00f block 9824428 must PASS after the ED seed; scope: deploy + one 500-rao invited canary lifecycle (setInvited, fund, deliver, accept, settle, withdraw) + read-only T1 negatives; openToAll stays false, no openToAllPayers; the escrow mirror ED seed is a native Substrate transfer of 500 rao to the blake2b mirrors; outside audit waived by Owner 2026-12-28 22:01Z (self-check byte-diff instead); read-backs per runbook section 7 must all pass (runtime 11,546 B, 17 getters, openToAll false, paused false, held 0, owed 0, solvent true, dispute key 0x/0/0, canary supplier 450000000000 / treasury 50000000000 / payer 0); STOP on any mismatch, no retry, no corrective write, no second deploy without a new exact instruction.",
+    "go_matches_call_hash": null
+  },
+  "executed": {
+    "block_number": 9824524,
+    "block_hash": "0x58ee2fffa44dea53b1cfd6283f33fb0f06e3bf8525fa3844971cfb65d59a6315",
+    "extrinsic_index": null,
+    "extrinsic_hash": "0xd95772bf30b7ab2ce027be82b3d7b6a0717b32d285c575c7887dc1d10bd04366",
+    "signer": "0xa87c7ecdf6Ae943eC43a33c28F0860083A781025",
+    "result": "status 0x1; gasUsed 2720511; contractAddress 0x86fc187fbf771302737916e8e9dbdf8a859cb3a9",
+    "events": [],
+    "finalized": true,
+    "readback": "runtime 11546 B; getters as in R1"
+  },
+  "follow_up_reads": [
+    {
+      "block": 9824517,
+      "block_hash": null,
+      "read": "C-M2 preflight",
+      "value": "PASS"
+    },
+    {
+      "block": null,
+      "block_hash": null,
+      "read": "canary settle credits",
+      "value": "supplier 450000000000; treasury 50000000000; payer 0"
+    },
+    {
+      "block": null,
+      "block_hash": null,
+      "read": "final held/owed/solvent",
+      "value": "0 / 0 / true"
+    }
+  ],
+  "corrections": [],
+  "published_operating_limits": {
+    "global_maxHeld_wei": "99000000000000000000 (99 TAO, contract-enforced)",
+    "per_job_ceiling_wei": "100000000000000000 (0.1 TAO, PROVISIONAL - an operating limit, not a contract check; the final figure awaits the UAE lawyer's DIFC Small Claims number)",
+    "invited_payers": [
+      "0x3514c4C2C384b8e876BeEF057E177879c4DA1871"
+    ],
+    "openToAll": false
+  },
+  "canary_transactions": {
+    "setInvited": "0xbecb8750ac1b02d2136d0bbe952052fa40e4b667d9881a336d6ce8682f68fd76",
+    "fund": "0xa7d94cdc02026986913f6c300a0657c64821c53d033fdfbb247a2d331266f4bc",
+    "deliver": "0xfcb66532a5dee5f3639d145bd6c46d8cc9c6d85f912722dc47a6dff4548ecc10",
+    "accept": "0xdb18b01b0a29e41c41af4a62f7adb0f5948a9fdbf67ba73179991ae1a3e8a9e0",
+    "settle": "0x2fd611fa01c5344ffd5c83ef4e54f6ba936fb211cc90a23c926dadbb57debac1",
+    "supplier_withdraw": "0x2c8f341114f6742b4ace86aaa69e704a8aea7a7600a01cf9cb60fb82b9057273",
+    "treasury_withdraw": "0x1e05ff0a70f79866ef2bfc8719492b01d980ed26c6b98157b2446a28d74980b5"
+  }
+}
