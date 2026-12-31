@@ -1,0 +1,9 @@
+{
+ "schema": "roa.signed/1",
+ "domain": "ROA-CATEGORIES/1",
+ "payload": "{\"checklists\":{\"data/1\":{\"gold_tasks\":\"6019c7276a70eddc8d187a29cb6a632778a20cfb8bbae4d82229c42ee0f3db45\",\"program_and_vectors\":\"e2a91b28cd6d0344825b9f6f32e6dd0ac814d7a195f5f7d8772a91348d581848\",\"refusing_checks\":\"2fe75c2bd72be2d15d465d99dd35b3653626a65be58ce8dbeeeb1c410ac83eb6\",\"rubric\":\"ceb883c139af062df6a0e15e619a2edf81201db245c5335c6ef482db0d7109e3\"},\"film/1\":{\"gold_tasks\":\"fae5cff5329a20cbf5d72ab8830809ce911d9a689bfdb2d8be2f256c112db606\",\"program_and_vectors\":\"9085deab3726a691d1c5e61b950a9eb8df43892e9f14bb0498ffa68f0f837f8e\",\"refusing_checks\":\"7e6f60f084c7abc402d5384a26698a7bf827ee27b44c91c2911dc5e59ad5ab94\",\"rubric\":\"4dcd9e58e60554df3b9c7fc9a007e92cd82df3be5f50b1ac13df6e03f9b1fd01\"},\"marketing/1\":{\"gold_tasks\":\"065372ac0959dab5c8a49adfc098d4f48cd399719b168eb487222a6019fc1087\",\"program_and_vectors\":\"39ebcc05334ec5b66b23867b086e3f67fa85a5b0ac4a50b76af339dccea27aae\",\"refusing_checks\":\"6afe2da3e7ee6659098070b19470ba2c5f4fcac5caf7b843f65c1ffab425ac8e\",\"rubric\":\"ada3c5ed742deeb9ac58789eabc7dbf57bece5c0171f75a3e2b99e0f7b923aed\"},\"security-audit/1\":{\"gold_tasks\":\"7e93ae1617ca81e0e0c2431aa56a8cafaf7da3e39d9b492adcf171e996968e7b\",\"program_and_vectors\":\"ea133ed9e3c91e43cdb2e05e53e5add72d58deb19da25fbf13ac10f0807b34f7\",\"refusing_checks\":\"827137b71fad0903df1439b7d0ec8b04d7c4603f00358ed6d4ba150bd60d3342\",\"rubric\":\"86ffdad0f1a50e42029ed9c50f3259fb4e96244810b7dd82cfecc672d2f5f6ea\"}},\"decided_utc\":\"2026-12-31T11:53:47Z\",\"enforced\":[],\"netuid\":57,\"open\":[\"marketing/1\",\"film/1\",\"data/1\",\"security-audit/1\"],\"schema\":\"roa.categories/1\",\"signer\":\"5EFafJ4s9c1LrCSoHKqbU6dpATvG8nKm4FHEHAikdBZjZLin\"}",
+ "payload_sha256": "ea022b44bdb305f357dd77dc73c8158f99d07b92a2bb15776a4bfc1ba880cc8c",
+ "signer": "5EFafJ4s9c1LrCSoHKqbU6dpATvG8nKm4FHEHAikdBZjZLin",
+ "key_type": "sr25519",
+ "signature": ""
+}
