@@ -23,6 +23,10 @@ One owner call = one record. Each record has three files in `records/`:
 
 If a record departs from this order (for example, a one-time owner exception or an urgent safety stop), the record says so in a notice at the top and in its `kind` and `Announcement and wait` fields.
 
+## Category decisions (Council-signed)
+
+This repository also carries Council-signed category decisions in `categories/` (for example `ROA-CATEGORIES/1` for netuid 57). They are not owner calls: they are the signed record of which job categories are open on the subnet and which checklist hashes each category rests on. The proof files named in each decision are published beside it.
+
 ## Owner addresses
 
 | Role | Address |
