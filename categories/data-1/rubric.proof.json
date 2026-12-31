@@ -1,0 +1,1 @@
+{"category":"data/1","files":[{"bytes":1670,"name":"rubric/rubric-data1.txt","published":true,"sha256":"f7bf76b988326ef296d9bc5101141c4c361e3b5de9f60fac507c8970178f8bb7"}],"item":"rubric","netuid":615,"note":"The rubric text of data/1. Its sha256 is the rubric_sha256 a data/1 job carries.","schema":"roa.category-proof/1","version":1}
