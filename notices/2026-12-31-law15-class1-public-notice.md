@@ -13,7 +13,7 @@ Bring **LAW 15 — The Trading Law (revision 19b, 2026-11-30)** into force as a 
   disputes and appeals; the platform trading screen may then be shown (your D4 ruling hid it).
 - Path: written proposal → 7 days public notice (this notice) → Entity Council decision → version tag
   → validator deploys the tag within 48 h (CN-GV1).
-- Still required before any public trading category opens: a dated written legal finding (Art. 21.1)
+- Still required before any public trading category opens: a dated written legal finding (LAW 15 Art. 21.1 — LAW 15's own article, not the Constitution)
   and the G5 custody disposition (LQ-9). Those run in parallel; this notice opens only the clock.
 
 ## Open owner choices attached (do not block the notice)
